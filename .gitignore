@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private photo data used during development — NOT part of the tool
+rauli.ombu/
